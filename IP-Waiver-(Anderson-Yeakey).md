@@ -1,0 +1,1 @@
+[IP Waiver (Anderson Yeakey).pdf](https://github.com/user-attachments/files/22283815/IP.Waiver.Anderson.Yeakey.pdf)
