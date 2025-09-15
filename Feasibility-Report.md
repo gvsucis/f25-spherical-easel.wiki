@@ -1,7 +1,8 @@
 ## Overview ##
 Spherical Easel is a web application written in Typescript with the Vue framework, intended for exploring geometry on a spherical surface. The project has a released version, the user end of which is accessible at https://easelgeo.app/. There will be two main goals for this semester: adding a more extensive test suite to the project using Vitest and adding persistent user settings that will be stored in the existing Firebase database attached to the project. Very little of a testing framework exists already, so the minimum goal will be to achieve 25% test coverage on the project. Persistent settings will require both frontend and backend work, and any new code/features implemented this semester will be expected to have the test suite extended to them as well.
 
-![The main page of the user end of Spherical Easel.][image1]![The user settings page, which is where most/any frontend work will occur.][image2]
+<img width="512" height="290" alt="MainScreen" src="https://github.com/user-attachments/assets/a0c487e7-57fc-4db7-a8c4-5bedfa1b1ae9" />
+<img width="512" height="125" alt="UserPage" src="https://github.com/user-attachments/assets/1e0a0a09-e818-4c10-973d-10c6cd267e7e" />
 
 ## Technical Specifications ##
 ### Languages ###
@@ -14,12 +15,12 @@ The primary API that will be used for this project, specifically for the persist
 ## Repository Workflow ##
 Individual Git branches will be created for new features. Test collections (including those added to new features) will be considered their own feature branch-wise, allowing for work to be separated between items in the project backlog. Note that bug fixes will also be considered their own “feature” or branch in this way as well. Merges back into the development branch (our fork from the main Spherical Easel branch) will only occur when a feature / test collection is finished, to help ensure stability in the development branch. In this way, the main development branch will only consist of finished/stable additions, or completed goals. At the end of the semester/project, it will be discussed with the client their satisfaction with the end product, and assuming proper completion of the projected goals, the development branch will have a final merge with the main Spherical Easel branch.
 
-![][image3]
+<img width="512" height="180" alt="GitFlow" src="https://github.com/user-attachments/assets/c54ba77e-25df-4aa4-b425-207cc2096b79" />
 
 ## Project Organization ##
 Spherical Easel users begin either by running the app locally or accessing it through their browser. Currently, all users can freely use the geometry tools to create and manipulate spherical geometric objects such as points and lines, with the app plotting them on the Easel workspace. The option to log in or modify the settings is provided in the bottom left, and by the end of this project, authenticated users will be able to store their personalized settings.
 
-![][image4]
+<img width="512" height="125" alt="UserPage" src="https://github.com/user-attachments/assets/2e27f259-97e3-43de-85c6-92e01715cb9f" />
 
 The Spherical Easel codebase follows a structure that supports feature development and testing. Source files are stored under the /src directory and divided into various subfolders.
 
