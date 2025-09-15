@@ -20,7 +20,7 @@ Individual Git branches will be created for new features. Test collections (incl
 ## Project Organization ##
 Spherical Easel users begin either by running the app locally or accessing it through their browser. Currently, all users can freely use the geometry tools to create and manipulate spherical geometric objects such as points and lines, with the app plotting them on the Easel workspace. The option to log in or modify the settings is provided in the bottom left, and by the end of this project, authenticated users will be able to store their personalized settings.
 
-<img width="512" height="125" alt="UserPage" src="https://github.com/user-attachments/assets/2e27f259-97e3-43de-85c6-92e01715cb9f" />
+<img width="384" alt="Project Organization Diagram" src="https://github.com/user-attachments/assets/263232cd-a9d6-4486-8282-ba2b82685af1" />
 
 The Spherical Easel codebase follows a structure that supports feature development and testing. Source files are stored under the /src directory and divided into various subfolders.
 
