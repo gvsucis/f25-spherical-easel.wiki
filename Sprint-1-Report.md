@@ -55,7 +55,7 @@ As for general workload, there is still a fair amount of headspace that can be f
 While work on Circle.ts tests didn’t finish by the end of the first sprint, if that backlog can be finished early in sprint 2, the hope is that work on the projected objectives for that sprint will still be completed on time. Testing was intended to be worked on throughout the project sprints, so there should still be available time to complete the unfinished backlog of sprint 1 while still moving on to other test files (and actually implementing the intended features).
 
 ## Burn Down Chart ##
-<img width="2041" height="847" alt="Sprint 1 Burndown Chart" src="https://github.com/user-attachments/assets/6bff8442-c5df-4969-bb10-535c60e27105" />
+<img width="1020" height="423" alt="Sprint 1 Burndown Chart" src="https://github.com/user-attachments/assets/6bff8442-c5df-4969-bb10-535c60e27105" />
 
 ## Teamwork Reflections ##
 ### Jacob Koronkiewicz ###
