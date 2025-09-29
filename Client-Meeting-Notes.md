@@ -142,7 +142,7 @@
       1. Just let the user choose how many decimals of precision they’d like (should be pretty simple)  
       2. Note that we’ll also have to change the tools “Management Group,” to allow for variable precision
 
-# **Meeting Report – September 18, 2025**
+# **Meeting Report – September 18, 2025** #
 
 ## **Agenda:**
 
