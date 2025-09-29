@@ -63,7 +63,7 @@ Jacob believes the overall team communication is going well, and is thankful for
 
 
 ### Sawyer Rogers ###
-
+Sawyer is pleased with the teamwork so far. As this is a primarily siloed project, the Slack channel is not very active, but still has some back and forth when someone has questions or things that require clarification. Sawyer was not present for the second client meeting during this sprint, but the other group members took notes that covered the important subjects, so not much value was lost.
 
 ### Anderson Yeakey ###
 Anderson is grateful for the team/client meetings, as they give a chance every week to discuss possible issues and clarification in-person both between team members and with the client. Also, it seems to him that team members are doing a good job so far of warning before there is a possible impedance to work, and everyone seems to be on the same page most of the time throughout the sprint.
