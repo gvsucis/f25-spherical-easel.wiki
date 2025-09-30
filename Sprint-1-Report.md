@@ -16,7 +16,8 @@ Anderson’s goal for sprint 1 was to finish tests for Circle.ts and help finish
 
 ## Progress Reflection ##
 ### Overview ###
-Sprint 1 was a learning-focused sprint that gave the team valuable experience with the testing framework, mocks, and the overall structure of the Spherical Easel codebase. 
+Sprint 1 was a learning-focused sprint that gave the team valuable experience with the testing framework, mocks, and the overall structure of the Spherical Easel codebase.
+We have not made any completed merges into our main branch yet. As such, there will be no commit tagged "sprint1." 
 
 ### Jacob Koronkiewicz ###
 Jacob successfully created a set of tests for Line.ts with most of the major functions covered. There are still some edge cases to cover, but the current tests verify things such as line construction, visibility toggles, and styling. Coverage landed at 63% when completed, which serves as a strong jumping off point to create more tests in the next sprint. The majority of the time spent during this sprint was learning the ins and outs of the existing application, so hopefully for future sprints tests can be produced much faster.
