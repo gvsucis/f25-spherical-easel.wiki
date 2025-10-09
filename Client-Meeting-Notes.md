@@ -216,3 +216,15 @@
 
 - Testing should focus on whether properties are updated correctly, not direct UI rendering
 
+# **Meeting Report – September 25, 2025** #
+
+## **Pre-Existing Tests:**
+
+
+# **Meeting Report – October 2, 2025** #
+
+## **Agenda:**
+
+# **Meeting Report – October 9, 2025** #
+
+## **Agenda:**
