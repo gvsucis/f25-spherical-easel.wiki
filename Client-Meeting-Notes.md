@@ -220,11 +220,110 @@
 
 ## **Pre-Existing Tests:**
 
+- Construction.loader and construction.list are going to be most similar in terms of test structure to the tests we are writing for plottables
+
+- git blame ‘filename’ allows for line by line viewing of a file’s history
+
+## **Wrappers:**
+
+- When should wrappers be used? Vue wrapper is used whenever testing a vue component
+
+- They are not needed for plottables tests, since they interact directly with the browser canvas.
+
+- Vue updates asynchronously, use nextTick() to wait for a refresh before making assertions in UI tests
+
+## **Mocks:**
+
+- Mocks are used to create controlled environments, replacing real functionality to avoid calling external resources
+Examples:
+	> Mock firebase authentication to avoid real network calls
+	> Use mock timers to avoid waiting in real time
+
+- For testing plottables, do not check the visual output, instead check that the appropriate method was called with the correct parameters
+
+## **Pinia and Stores:**
+
+- Pinia is the global state manager, for tests, use a test Pinia store so components can still connect
+
+- Stores must be created before mounting a component that depends on them
+
+## **Testing Plottables:**
+
+- To test the plottables may need to use the models class
+
+- Testing should focus on whether properties are updated correctly, not direct UI rendering
 
 # **Meeting Report – October 2, 2025** #
 
-## **Agenda:**
+## **Updates:**
+
+- We have gone from sprint one to sprint two
+
+- We aren't fully done with our tests for sprint one, but we will be working on those this week and moving onto the proper things for this sprint
+
+- Testing Framework
+	- We are mostly new to this, which is giving some issues
+
+## **Discussion:**
+
+- Discussed benefits of testing and the history of testing at GV
+
+## **Forecast:**
+
+- Finish up what we didn’t in the first sprint, then move onto the new UI elements
+
+## **Issues:**
+
+- Dashes.clear() not defined
+	- Turns out this is an issue with two.js, and there is a hack to fix it:
+	- In the /patches directory, you can find the patch
+	- The issue is that we overrode the original [key: number]: number; offset: number for dashes, but we overrode it to be an array of numbers
+	- Reinvestigate this issue with this in mind
+
+## **General Workflow:**
+
+- We don’t need to test every class, just choose a few from each folder/category
+
+- Once we get a few of each of those finished, we can move on to something else
+
+- This lets us give a model for future testing development to do work
 
 # **Meeting Report – October 9, 2025** #
 
-## **Agenda:**
+## **General Updates:**
+
+- Sawyer is working on fill preferences, Jacob is working on boundary preferences, Anderson is trying to catch us up on tests.
+
+- We should continue implementing the user preferences in the way that Sawyer did for fill style (user app preferences page + editing option in the rightside toolbar on the main page).
+
+- For Firebase implementation, we should store an object with the user preferences we add this semester. The object should be used for visual styles.
+
+- Should we have a specific store for the user preferences we add? Or should they be added to the user store? -> Preferences object can be stored in the user store (so we don’t have to create a new one and pull from Firebase multiple times on server connect).
+
+- We went over the user preference list we had planned for the rest of the semester again.
+
+## **Bugs and Issues:**
+
+- Sawyer found lots of console errors when loading the project on dev (CORS errors, etc.), they occur sometimes but not always (cause not determined yet)
+
+- The tools don’t always show up when screen space is too narrow, this may be hard coded.
+
+- We should file an issue about the zoom toolbar issue on the main (dulimarta) fork (Anderson will take care of this).
+
+- If the page gets reloaded, you get logged out. (We now believe this is intended behavior)
+
+- We had some issues with the app preferences page (the user settings page), this still has to be worked on.
+
+- Having issues with shading and solid fill looking the exact same (shading just makes it slightly lighter). The shading should be giving a gradient.
+
+## **Message Filter (to be implemented later):**
+
+- Currently on live, the message center messages have an “empty” spot on the left where there is an unusable icon that should be interactable. This may need to be fixed at some point this semester.
+
+- When we implement the message center filter, we should put the main page selection somewhere in the message center UI (not the tab where the other preferences are being put right now). Possibly some kind of carrot/nested dialog in the header/footer to pop out the filter settings. 
+
+- Instead of buttons, an icon representing message types? More readable?
+
+- Vue’s “Button Group” would be a good implementation.
+
+- Message filter: there is a message hub component, messages can be pushed to its stack, when we enable the filter we should keep everything in the stack structure and just have the filter not display everything.
